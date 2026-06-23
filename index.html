@@ -1336,6 +1336,15 @@ body {
         <span class="icon">🚨</span> Инциденты
         <span class="nav-badge">3</span>
       </a>
+      <a class="nav-item" data-page="parking" onclick="navigate('parking')">
+        <span class="icon">🅿️</span> Парковка
+      </a>
+      <a class="nav-item" data-page="points" onclick="navigate('points')">
+        <span class="icon">📍</span> Точки
+      </a>
+      <a class="nav-item" data-page="facepay" onclick="navigate('facepay')">
+        <span class="icon">😊</span> Оплата лицом
+      </a>
       <a class="nav-item" data-page="child" onclick="navigate('child')">
         <span class="icon">👶</span> Поиск ребёнка
       </a>
@@ -1563,6 +1572,171 @@ body {
         </div>
       </div>
 
+      <!-- ═══ PARKING ═══ -->
+      <div class="page" id="page-parking">
+        <div class="page-header">
+          <h1 class="page-title">Парковка</h1>
+          <div class="filter-chips">
+            <button class="filter-chip active">Все</button>
+            <button class="filter-chip">Активные</button>
+            <button class="filter-chip">Неоплачено</button>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card big-stat">
+            <div class="big-stat-header">🚗 Машин на парковке</div>
+            <div class="stat-value">84</div>
+            <div class="gender-chips">
+              <div class="gender-chip">Вместимость <span>120</span></div>
+              <div class="gender-chip">Свободно <span>36</span></div>
+            </div>
+          </div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(44,219,102,0.12)">💰</div><div class="stat-trend up">↑ +8%</div></div><div class="stat-value">2 450 000</div><div class="stat-label">Выручка сегодня, сум</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(74,154,255,0.12)">🚙</div></div><div class="stat-value">312</div><div class="stat-label">Въездов за сегодня</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(253,150,68,0.12)">⚠️</div></div><div class="stat-value">7</div><div class="stat-label">Должников · 180 000 сум</div></div>
+        </div>
+
+        <div style="margin:8px 0 14px;font-weight:700;font-size:15px">Сессии парковки</div>
+
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--success)"></div>
+          <div class="alert-icon-box" style="background:rgba(44,219,102,0.12)">🚗</div>
+          <div class="alert-info"><h4>01 A 777 AA</h4><p>Въезд 12:47  •  2ч 15мин  •  на парковке</p></div>
+          <span class="alert-resolved" style="color:var(--warning)">18 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--success)"></div>
+          <div class="alert-icon-box" style="background:rgba(44,219,102,0.12)">🚗</div>
+          <div class="alert-info"><h4>01 B 412 KA</h4><p>Въезд 13:30  •  1ч 32мин  •  на парковке</p></div>
+          <span class="alert-resolved" style="color:var(--warning)">10 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:rgba(127,146,160,0.5)"></div>
+          <div class="alert-icon-box" style="background:rgba(127,146,160,0.12)">🚗</div>
+          <div class="alert-info"><h4>30 H 905 MA</h4><p>Въезд 09:10  •  выезд 12:40  •  3ч 30мин</p></div>
+          <span class="alert-resolved" style="color:var(--error)">К оплате 24 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:rgba(127,146,160,0.5)"></div>
+          <div class="alert-icon-box" style="background:rgba(127,146,160,0.12)">🚗</div>
+          <div class="alert-info"><h4>01 A 220 OA</h4><p>Въезд 10:05  •  выезд 11:20  •  1ч 15мин</p></div>
+          <span class="alert-resolved">✓ Оплачено</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:rgba(127,146,160,0.5)"></div>
+          <div class="alert-icon-box" style="background:rgba(127,146,160,0.12)">🚗</div>
+          <div class="alert-info"><h4>85 A 001 AA</h4><p>В белом списке  •  персонал</p></div>
+          <span class="alert-resolved">Бесплатно</span>
+        </div>
+      </div>
+
+      <!-- ═══ POINTS ═══ -->
+      <div class="page" id="page-points">
+        <div class="page-header">
+          <h1 class="page-title">Точки</h1>
+          <div class="filter-chips">
+            <button class="filter-chip active">Сегодня</button>
+            <button class="filter-chip">Неделя</button>
+            <button class="filter-chip">Месяц</button>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card big-stat">
+            <div class="big-stat-header">⏳ В очереди сейчас</div>
+            <div class="stat-value">23</div>
+            <div class="gender-chips">
+              <div class="gender-chip">Точек <span>6</span></div>
+              <div class="gender-chip">Ожидание <span>4 мин</span></div>
+            </div>
+          </div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(74,154,255,0.12)">👥</div><div class="stat-trend up">↑ +6%</div></div><div class="stat-value">1 240</div><div class="stat-label">Обслужено сегодня</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(253,150,68,0.12)">🚶</div></div><div class="stat-value">38</div><div class="stat-label">Ушли из очереди</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(250,25,62,0.12)">⚠️</div></div><div class="stat-value">5</div><div class="stat-label">Превышения SLA</div></div>
+        </div>
+
+        <div style="margin:8px 0 14px;font-weight:700;font-size:15px">Точки обслуживания</div>
+
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--error)"></div>
+          <div class="alert-icon-box" style="background:rgba(250,25,62,0.12)">📍</div>
+          <div class="alert-info"><h4>Касса 1</h4><p>Очередь 8  •  ожидание 11 мин  •  ушли 4</p></div>
+          <span class="alert-resolved" style="color:var(--error)">SLA ⚠️</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--warning)"></div>
+          <div class="alert-icon-box" style="background:rgba(253,150,68,0.12)">📍</div>
+          <div class="alert-info"><h4>Аттракцион «Вихрь»</h4><p>Очередь 6  •  ожидание 7 мин  •  ушли 2</p></div>
+          <span class="alert-resolved" style="color:var(--warning)">7 мин</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--success)"></div>
+          <div class="alert-icon-box" style="background:rgba(44,219,102,0.12)">📍</div>
+          <div class="alert-info"><h4>Главный вход</h4><p>Очередь 3  •  ожидание 2 мин  •  ушли 0</p></div>
+          <span class="alert-resolved">2 мин</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--success)"></div>
+          <div class="alert-icon-box" style="background:rgba(44,219,102,0.12)">📍</div>
+          <div class="alert-info"><h4>Касса 2</h4><p>Очередь 2  •  ожидание 3 мин  •  ушли 1</p></div>
+          <span class="alert-resolved">3 мин</span>
+        </div>
+      </div>
+
+      <!-- ═══ FACE PAY ═══ -->
+      <div class="page" id="page-facepay">
+        <div class="page-header">
+          <h1 class="page-title">Оплата лицом</h1>
+          <div class="filter-chips">
+            <button class="filter-chip active">Сегодня</button>
+            <button class="filter-chip">Неделя</button>
+            <button class="filter-chip">Месяц</button>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card big-stat">
+            <div class="big-stat-header">👨‍👩‍👧 Семейных счетов</div>
+            <div class="stat-value">156</div>
+            <div class="gender-chips">
+              <div class="gender-chip">Детей <span>312</span></div>
+              <div class="gender-chip">Активных <span>148</span></div>
+            </div>
+          </div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(74,154,255,0.12)">💳</div><div class="stat-trend up">↑ +14%</div></div><div class="stat-value">430</div><div class="stat-label">Платежей сегодня</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(44,219,102,0.12)">💰</div></div><div class="stat-value">5 600 000</div><div class="stat-label">Оборот сегодня, сум</div></div>
+          <div class="stat-card"><div class="stat-card-header"><div class="stat-icon" style="background:rgba(253,150,68,0.12)">⏸️</div></div><div class="stat-value">8</div><div class="stat-label">На паузе</div></div>
+        </div>
+
+        <div style="margin:8px 0 14px;font-weight:700;font-size:15px">Семейные счета</div>
+
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--primary)"></div>
+          <div class="alert-icon-box" style="background:rgba(74,154,255,0.12)">👤</div>
+          <div class="alert-info"><h4>Каримов А.</h4><p>Карта ···· 4242  •  3 в семье  •  лимит 50 000/день</p></div>
+          <span class="alert-resolved" style="color:var(--text-grey)">240 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--primary)"></div>
+          <div class="alert-icon-box" style="background:rgba(74,154,255,0.12)">👤</div>
+          <div class="alert-info"><h4>Рашидова М.</h4><p>Карта ···· 8810  •  2 в семье  •  лимит 30 000/день</p></div>
+          <span class="alert-resolved" style="color:var(--text-grey)">95 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:var(--primary)"></div>
+          <div class="alert-icon-box" style="background:rgba(74,154,255,0.12)">👤</div>
+          <div class="alert-info"><h4>Усмонов Д.</h4><p>Карта ···· 1290  •  4 в семье  •  лимит 80 000/день</p></div>
+          <span class="alert-resolved" style="color:var(--text-grey)">410 000 сум</span>
+        </div>
+        <div class="alert-item">
+          <div class="alert-priority" style="background:rgba(253,150,68,0.5)"></div>
+          <div class="alert-icon-box" style="background:rgba(253,150,68,0.12)">👤</div>
+          <div class="alert-info"><h4>Тошматова З.</h4><p>Карта ···· 7733  •  1 в семье  •  на паузе</p></div>
+          <span class="alert-resolved" style="color:var(--warning)">Пауза</span>
+        </div>
+      </div>
+
       <!-- ═══ CHILD SEARCH ═══ -->
       <div class="page" id="page-child">
         <div class="page-header"><h1 class="page-title">Поиск ребёнка</h1></div>
@@ -1613,6 +1787,9 @@ body {
           <div class="module-card licensed"><div class="module-header"><span class="module-emoji">🚬</span><span class="module-badge active">Активен</span></div><h3>Smoke Detector</h3><p>Детекция курения в запретных зонах</p><div class="module-stats"><span>📹 3</span><span>⚠️ 4</span><span>📊 23</span></div></div>
           <div class="module-card licensed"><div class="module-header"><span class="module-emoji">⚔️</span><span class="module-badge active">Активен</span></div><h3>Fight Detector</h3><p>Обнаружение драк и агрессии</p><div class="module-stats"><span>📹 2</span><span>⚠️ 2</span><span>📊 5</span></div></div>
           <div class="module-card licensed"><div class="module-header"><span class="module-emoji">👶</span><span class="module-badge active">Активен</span></div><h3>Child Search</h3><p>Поиск ребёнка по фото на камерах</p><div class="module-stats"><span>📹 8</span><span>⚠️ 0</span><span>📊 0</span></div></div>
+          <div class="module-card licensed"><div class="module-header"><span class="module-emoji">🅿️</span><span class="module-badge active">Активен</span></div><h3>Парковка (ANPR)</h3><p>Распознавание номеров, тарификация, шлагбаум</p><div class="module-stats"><span>📹 4</span><span>🚗 84</span><span>💰 2.4M</span></div></div>
+          <div class="module-card licensed"><div class="module-header"><span class="module-emoji">📍</span><span class="module-badge active">Активен</span></div><h3>Точки и очереди</h3><p>Длина очереди, время ожидания, SLA-контроль</p><div class="module-stats"><span>📹 6</span><span>⏳ 23</span><span>⚠️ 5</span></div></div>
+          <div class="module-card licensed"><div class="module-header"><span class="module-emoji">😊</span><span class="module-badge active">Активен</span></div><h3>Оплата лицом</h3><p>Семейные счета, оплата по распознаванию лица</p><div class="module-stats"><span>👨‍👩‍👧 156</span><span>💳 430</span><span>💰 5.6M</span></div></div>
           <div class="module-card"><div class="module-header"><span class="module-emoji">🎢</span><span class="module-badge inactive">Не лицензирован</span></div><h3>Attraction Guard</h3><p>Ребёнок без сопровождения взрослого на аттракционах</p></div>
           <div class="module-card"><div class="module-header"><span class="module-emoji">🧾</span><span class="module-badge inactive">Не лицензирован</span></div><h3>Receipt Monitor</h3><p>Контроль продаж: товар без чека</p></div>
         </div>
@@ -1652,7 +1829,7 @@ body {
           <div class="settings-section-title">О системе</div>
           <div class="settings-tile"><span class="icon">ℹ️</span><div class="info"><div class="title">Версия</div><div class="subtitle">1.0.0 (build 1)</div></div></div>
           <div class="settings-tile"><span class="icon">🎮</span><div class="info"><div class="title">GPU</div><div class="subtitle">NVIDIA RTX 4090 — 45% нагрузка</div></div></div>
-          <div class="settings-tile"><span class="icon">🔐</span><div class="info"><div class="title">Лицензия</div><div class="subtitle">4 модуля активно</div></div></div>
+          <div class="settings-tile"><span class="icon">🔐</span><div class="info"><div class="title">Лицензия</div><div class="subtitle">7 модулей активно</div></div></div>
         </div>
       </div>
 
